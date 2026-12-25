@@ -1,0 +1,250 @@
+{
+ "parts": [
+  {
+   "n": 1,
+   "title": "",
+   "audio": "audio/part1.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 1,
+     "to": 10,
+     "head": "Questions 1–10",
+     "instr": [
+      "Complete the form below.",
+      "Write <strong>ONE WORD AND/OR A NUMBER</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Weekend Course Booking</strong></p><ul><li>Booking for: a guitar workshop</li><li>Start date: [[1]]</li><li>Course code: [[2]]</li><li>Previous course attended: Editing [[3]]</li><li>Name: Nick [[4]]</li><li>Address: 27 Hawthorn [[5]], Bristol, BS4 2QG</li><li>Contact number: 07707 438 297</li><li>Age: 26</li><li>Occupation: [[6]]</li><li>Dietary requests: no [[7]]</li><li>One-to-one lesson selected: [[8]] guitar</li><li>First heard about us from: a [[9]]</li><li>Additional request: would like [[10]] if possible</li></ul>"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "title": "",
+   "audio": "audio/part2.mp3",
+   "groups": [
+    {
+     "type": "box",
+     "from": 11,
+     "to": 15,
+     "head": "Questions 11–15",
+     "instr": [
+      "What is the main attraction in each of the following areas of the festival?",
+      "Choose <strong>FIVE</strong> answers from the box and write the correct letter, <strong>A–G</strong>, next to Questions 11–15."
+     ],
+     "boxTitle": "Attractions",
+     "options": {
+      "A": "talks about gardening",
+      "B": "live music",
+      "C": "an art exhibition",
+      "D": "a children’s playground",
+      "E": "evening entertainment",
+      "F": "a competition for adults",
+      "G": "vegetable market"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 11,
+       "t": "Bridge Street"
+      },
+      {
+       "n": 12,
+       "t": "King’s Park"
+      },
+      {
+       "n": 13,
+       "t": "Oakvale School"
+      },
+      {
+       "n": 14,
+       "t": "Green Road"
+      },
+      {
+       "n": 15,
+       "t": "Sun Lane"
+      }
+     ]
+    },
+    {
+     "type": "mcq",
+     "from": 16,
+     "to": 20,
+     "head": "Questions 16–20",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 16,
+       "q": "What does Sam say about the festival tickets?",
+       "options": {
+        "A": "They allow you to get into all the festival events.",
+        "B": "They are more expensive to buy on the day.",
+        "C": "They have nearly all been sold."
+       }
+      },
+      {
+       "n": 17,
+       "q": "On the last night of the festival, visitors will be able to",
+       "options": {
+        "A": "take part in a dance.",
+        "B": "go to a theatre performance.",
+        "C": "watch some fireworks."
+       }
+      },
+      {
+       "n": 18,
+       "q": "What will be provided for international visitors?",
+       "options": {
+        "A": "discounts on accommodation",
+        "B": "tours of the local area",
+        "C": "a guide written in different languages"
+       }
+      },
+      {
+       "n": 19,
+       "q": "What information is given about car park A?",
+       "options": {
+        "A": "It is bigger than car park B.",
+        "B": "It is closer to town than car park B.",
+        "C": "It will close earlier than car park B."
+       }
+      },
+      {
+       "n": 20,
+       "q": "What change have the organisers made to the programme this year?",
+       "options": {
+        "A": "replacing the programme with an app",
+        "B": "reducing the number of programmes printed",
+        "C": "introducing a charge for the programmes"
+       }
+      }
+     ],
+     "title": "Denford Festival"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "title": "",
+   "audio": "audio/part3.mp3",
+   "groups": [
+    {
+     "type": "html",
+     "from": 21,
+     "to": 23,
+     "head": "Questions 21–23",
+     "instr": [
+      "Complete the notes below.",
+      "Write <strong>NO MORE THAN TWO WORDS</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Action Research Course for Practising Teachers</strong></p><p>Course leader: Alan Cumner (get his recent book called ‘[[21]]’)</p><p>Course objectives: to develop skills in:</p><ul><li>using different research techniques</li><li>researching as part of a [[22]]</li><li>[[23]] (in a collaborative culture)</li></ul>"
+    },
+    {
+     "type": "html",
+     "from": 24,
+     "to": 30,
+     "head": "Questions 24–30",
+     "instr": [
+      "Complete the tables below.",
+      "Write <strong>NO MORE THAN TWO WORDS</strong> for each answer."
+     ],
+     "html": "<p class=\"n-title\"><strong>Course Components</strong></p><div class=\"tablewrap\"><table class=\"qtable\"><tr><th>Observational techniques</th><th>Additional information</th></tr><tr><td>Using observation checklists</td><td>To record aspects of lesson, e.g. [[24]] of pupils</td></tr><tr><td>Writing a [[25]]</td><td>Used to improve skill of reflection</td></tr><tr><td>[[26]]</td><td>Try out on fellow students (in classroom [[27]])</td></tr></table></div><div class=\"tablewrap\"><table class=\"qtable\"><tr><th>Non-observational techniques</th><th>Additional information</th></tr><tr><td>Analysing [[28]]</td><td>Use statistics based on own students</td></tr><tr><td>Using questionnaires</td><td>Use the [[29]] to find respondents</td></tr><tr><td>Using [[30]]</td><td>Own choice of respondents</td></tr></table></div>"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "title": "",
+   "audio": "audio/part4.mp3",
+   "groups": [
+    {
+     "type": "mcq",
+     "from": 31,
+     "to": 33,
+     "head": "Questions 31–33",
+     "instr": [
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>."
+     ],
+     "items": [
+      {
+       "n": 31,
+       "q": "What impact does Marc Prensky believe that digital technology has had on young people?",
+       "options": {
+        "A": "It has altered their thinking patterns.",
+        "B": "It has harmed their physical development.",
+        "C": "It has limited their brain capacity."
+       }
+      },
+      {
+       "n": 32,
+       "q": "Digital immigrants tend to access computers",
+       "options": {
+        "A": "using their native language.",
+        "B": "less efficiently than young people.",
+        "C": "for less important information."
+       }
+      },
+      {
+       "n": 33,
+       "q": "What example is given of having a ‘digital accent’?",
+       "options": {
+        "A": "having less effective typing skills",
+        "B": "doing things the old-fashioned way",
+        "C": "being unable to understand instructions"
+       }
+      }
+     ]
+    },
+    {
+     "type": "box",
+     "from": 34,
+     "to": 40,
+     "head": "Questions 34–40",
+     "instr": [
+      "Which theorist makes each of the following points?",
+      "Choose the correct letter, <strong>A</strong>, <strong>B</strong> or <strong>C</strong>, next to Questions 34–40."
+     ],
+     "boxTitle": "Theorists",
+     "options": {
+      "A": "Allen",
+      "B": "James",
+      "C": "Vander"
+     },
+     "after": false,
+     "items": [
+      {
+       "n": 34,
+       "t": "Current teaching methods don’t work."
+      },
+      {
+       "n": 35,
+       "t": "Many students don’t understand computers."
+      },
+      {
+       "n": 36,
+       "t": "Computer technology doesn’t interest all students."
+      },
+      {
+       "n": 37,
+       "t": "Students can still learn the traditional way."
+      },
+      {
+       "n": 38,
+       "t": "Students still need to learn research skills."
+      },
+      {
+       "n": 39,
+       "t": "We should use computer games to teach."
+      },
+      {
+       "n": 40,
+       "t": "Computers can’t replace educators."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
